@@ -46,7 +46,11 @@ During the selected monitoring period:
 This project used basic EC2 monitoring. Detailed monitoring was not enabled. AWS resource usage and associated charges should be checked and unnecessary resources stopped or removed after practice.
 
 ## Screenshots
-Screenshots of the EC2 instance and CloudWatch dashboard can be added here.
+The following screenshots show the AWS EC2 monitoring dashboard and CloudWatch metrics created during this project.
+
+- CloudWatch dashboard
+- EC2 monitoring metrics
+- Infrastructure monitoring results
 
 ---
 **Project Type:** Beginner AWS Hands-on Project  
